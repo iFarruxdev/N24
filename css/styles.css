@@ -209,7 +209,7 @@ header > .header-top > .header-container > .header-end > form {
   margin-right: 25px;
 }
 header > .header-top > .header-container > .header-end .global-search {
-  width: 300px;
+  width: 250px;
   padding-top: 15px;
   padding-right: 20px;
   padding-bottom: 13px;
@@ -516,6 +516,9 @@ footer {
 footer > .footer-container {
   padding: 40px 162.5px;
 }
+footer *:focus {
+  outline: 2px dotted #fff !important;
+}
 footer > .footer-container > .footer-list {
   width: 100%;
   height: 216px;
@@ -582,7 +585,11 @@ footer > .footer-container > .footer-icons {
 .icons > .icons-item > a > img {
   width: 25px;
   height: 25px;
-  object-fit: cover;
+  object-fit: contain;
+  display: flex;
+}
+.icons > .icons-item {
+  display: flex;
 }
 .icons > .icons-item:not(:last-child) {
   margin-right: 25px;
