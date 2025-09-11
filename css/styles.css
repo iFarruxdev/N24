@@ -77,6 +77,7 @@ b {
   margin-right: 35px;
   justify-content: center;
   user-select: none;
+  text-decoration: none;
 }
 .site-logo:hover {
   opacity: 0.9;
@@ -604,4 +605,58 @@ footer > .footer-container > .footer-icons {
   display: flex;
   align-items: center;
   list-style: none;
+}
+
+/* CONTACT */
+
+.contact-page-form {
+  width: 696px;
+  display: flex;
+  flex-direction: column;
+}
+.contact-page-heading {
+  font-size: 24px;
+  line-height: normal;
+  font-weight: 500;
+  margin-bottom: 20px;
+  user-select: none;
+}
+.label-group {
+}
+.form-inputs {
+  width: 696px;
+  height: 55px;
+  border: 1px solid #00000033;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  color: rgba(0, 0, 0, 0.5);
+}
+.flex-items {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+.form-inputs-name {
+  width: 343px;
+  margin-bottom: 0;
+  margin-right: 10px;
+}
+.form-inputs-email {
+  width: 343px;
+  margin-bottom: 0;
+}
+.text-area {
+  width: 100%;
+  min-height: 180px;
+  resize: vertical;
+  padding-top: 15px;
+}
+.primary-button {
+  background-color: #7297EF;
+  align-self: flex-end;
+  margin-top: 20px;
+  outline: 2px dotted #7296EC !important;
+  outline-offset: 3px;
 }
