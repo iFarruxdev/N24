@@ -500,9 +500,15 @@ main {
 .main-news > .main-news-content > .main-news-list .main-news-info > .children {
   display: inline;
 }
-.main-news > img {
+.main-news > .main-news-image {
   width: 393px;
   height: 338px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.main-news > .main-news-image-list {
+  width: 393px;
+  height: 593px;
   object-fit: cover;
 }
 
