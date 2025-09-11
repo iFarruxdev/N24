@@ -64,23 +64,45 @@
     <div class="main-container container">
       <section class="contact-page">
         <h2 class="contact-page-heading">Напишите нам</h2>
-        <form action="https://echo.htmlacademy.ru" class="contact-page-form">
-          <div class="flex-items">
-            <div class="label-group">
-              <input class="form-inputs form-inputs-name" required aria-label="Имя" type="text" name="name" placeholder="Имя">
+        <div class="contact-content">
+          <form action="https://echo.htmlacademy.ru" method="POST" class="contact-page-form">
+            <div class="flex-items">
+              <div class="label-group">
+                <input class="form-inputs form-inputs-name" required aria-label="Имя" type="text" name="name" placeholder="Имя">
+              </div>
+              <div class="label-group">
+                <input class="form-inputs form-inputs-email" required aria-label="Номер телефона" type="tel" name="Номер телефона" placeholder="Номер телефона">
+              </div>
             </div>
             <div class="label-group">
-              <input class="form-inputs form-inputs-email" required aria-label="Номер телефона" type="tel" name="Номер телефона" placeholder="Номер телефона">
+              <input class="form-inputs" required aria-label="Электронная почта" type="email" name="Электронная почта" placeholder="Электронная почта">
             </div>
+            <div class="label-group">
+              <textarea class="form-inputs text-area" required placeholder="Текст" name="masage"></textarea>
+            </div>
+            <button class="notfication-button primary-button">Отправить</button>
+          </form>
+          <div class="contact-information">
+            <dl class="contact-information-list">
+              <div class="contact-information-item">
+                <dt class="information-item-title">Электронная почта</dt>
+                <dd class="information-item-info">
+                  <a href="mailto:info@namanganliklar24.uz?subject=Namanganliklar24.uz%20saytidan%20xabar">info@namanganliklar24.uz</a>
+                </dd>
+              </div>
+              <div class="contact-information-item">
+                <dt class="information-item-title">Номер телефона</dt>
+                <dd class="information-item-info">
+                  <a href="tel:+998885225476">+998 88 522-54-76</a>
+                </dd>
+              </div>
+              <div class="contact-information-item">
+                <dt class="information-item-title">Адрес</dt>
+                <dd class="information-item-info">Ташкент, площадь Мустакиллик, 6 </dd>
+              </div>
+            </dl>
           </div>
-          <div class="label-group">
-            <input class="form-inputs" required aria-label="Электронная почта" type="email" name="Электронная почта" placeholder="Электронная почта">
-          </div>
-          <div class="label-group">
-            <textarea class="form-inputs text-area" required placeholder="Текст" name="masage"></textarea>
-          </div>
-          <button class="notfication-button primary-button">Отправить</button>
-        </form>
+        </div>
       </section>
     </div>
   </main>

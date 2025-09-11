@@ -221,6 +221,10 @@ header > .header-top > .header-container > .header-end .global-search {
   line-height: 100%;
   color: #8D8D8D;
   background-color: white;
+  background-image: url("../images/search.svg");
+  background-repeat: no-repeat;
+  background-size: 20px;
+  background-position: 15px center;
 }
 header > .header-top > .header-container > .header-end > a {
   margin-left: 25px;
@@ -345,6 +349,10 @@ main {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  background-image: url("../images/notfication.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
 }
 
 .site-notfication-text > h2 {
@@ -609,6 +617,12 @@ footer > .footer-container > .footer-icons {
 
 /* CONTACT */
 
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
 .contact-page-form {
   width: 696px;
   display: flex;
@@ -620,8 +634,6 @@ footer > .footer-container > .footer-icons {
   font-weight: 500;
   margin-bottom: 20px;
   user-select: none;
-}
-.label-group {
 }
 .form-inputs {
   width: 696px;
@@ -657,6 +669,50 @@ footer > .footer-container > .footer-icons {
   background-color: #7297EF;
   align-self: flex-end;
   margin-top: 20px;
+}
+.primary-button:focus {
   outline: 2px dotted #7296EC !important;
   outline-offset: 3px;
+}
+
+/* CONTACT - INFORMATION */
+
+.contact-information {
+  padding: 40px 25px;
+  width: 494px;
+  background-color: #f6f6f6;
+  border-radius: 10px;
+  color: black;
+}
+.contact-information-item:not(:last-child) {
+  border-bottom: 1px solid #d2d2d2;
+  padding-bottom: 20px;
+}
+.contact-information-item:not(:first-child) {
+  margin-top: 20px;
+}
+.information-item-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: normal;
+  margin-bottom: 7px;
+}
+.information-item-info {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* RETINA - BGS */
+
+@media
+only screen and (-webkit-min-device-pixel-ratio: 2),
+only screen and (   min--moz-device-pixel-ratio: 2),
+only screen and (     -o-min-device-pixel-ratio: 2/1),
+only screen and (        min-device-pixel-ratio: 2),
+only screen and (                min-resolution: 192dpi),
+only screen and (                min-resolution: 2dppx) {
+  .site-notfication {
+    background-image: url("../images/notfication@2x.jpg");
+  }
 }
